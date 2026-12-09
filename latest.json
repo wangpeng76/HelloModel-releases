@@ -1,0 +1,26 @@
+{
+  "version": "1.1.0-desktop.5",
+  "tag": "v1.1.0-desktop.5",
+  "installer": "HelloModel_1.1.0-desktop.5_x64-setup.exe",
+  "url": "https://github.com/wangpeng76/HelloModel-releases/releases/download/v1.1.0-desktop.5/HelloModel_1.1.0-desktop.5_x64-setup.exe",
+  "size": 4956787,
+  "sha256": "2d663625ff44cb8d269ac09b5787b8279dd580f796fc0b74faa16dd99b786f6c",
+  "publishedAt": "2026-12-09T12:40:44Z",
+  "assets": [
+    {
+      "name": "HelloModel_1.1.0-desktop.5_x64-setup.exe",
+      "size": 4956787,
+      "sha256": "2d663625ff44cb8d269ac09b5787b8279dd580f796fc0b74faa16dd99b786f6c"
+    },
+    {
+      "name": "install-setup.cmd",
+      "size": 2476,
+      "sha256": "07c88d2bf71c8f5ac4427a63372dab1027eac2a7607121875354112121521e11"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 193,
+      "sha256": "f939545b7ad5c277f75548685e73513fa45b54f4042efd76d2532bb2d68f7b0b"
+    }
+  ]
+}
