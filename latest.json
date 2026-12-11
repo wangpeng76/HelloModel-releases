@@ -1,16 +1,16 @@
 {
-  "version": "1.1.0-desktop.7",
-  "tag": "v1.1.0-desktop.7",
-  "installer": "HelloModel_1.1.0-desktop.7_x64-setup.exe",
-  "url": "https://github.com/wangpeng76/HelloModel-releases/releases/download/v1.1.0-desktop.7/HelloModel_1.1.0-desktop.7_x64-setup.exe",
-  "size": 4968845,
-  "sha256": "0d4aede0d4790fee75636d7570400235c968691513b9089c8279b8a7a231c0d7",
-  "publishedAt": "2026-12-10T17:36:56Z",
+  "version": "1.1.0-desktop.8",
+  "tag": "v1.1.0-desktop.8",
+  "installer": "HelloModel_1.1.0-desktop.8_x64-setup.exe",
+  "url": "https://github.com/wangpeng76/HelloModel-releases/releases/download/v1.1.0-desktop.8/HelloModel_1.1.0-desktop.8_x64-setup.exe",
+  "size": 4966978,
+  "sha256": "034c034ee92a98d86023d6e5a86587431d5c2424b17a2f42862cddc6171f790b",
+  "publishedAt": "2026-12-11T06:35:14Z",
   "assets": [
     {
-      "name": "HelloModel_1.1.0-desktop.7_x64-setup.exe",
-      "size": 4968845,
-      "sha256": "0d4aede0d4790fee75636d7570400235c968691513b9089c8279b8a7a231c0d7"
+      "name": "HelloModel_1.1.0-desktop.8_x64-setup.exe",
+      "size": 4966978,
+      "sha256": "034c034ee92a98d86023d6e5a86587431d5c2424b17a2f42862cddc6171f790b"
     },
     {
       "name": "install-setup.cmd",
@@ -20,7 +20,7 @@
     {
       "name": "SHA256SUMS.txt",
       "size": 193,
-      "sha256": "3b93f69107b5b72918a8ce5c6837c53af3575e9238204acf51f674617d681b6c"
+      "sha256": "42f95f7797614b9114bf7bb8144143a155c8c4b4fc9fcd6f86c7ea40e1040944"
     }
   ]
 }
